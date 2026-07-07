@@ -1,0 +1,9 @@
+# Core - required by all connectors
+pyyaml>=6.0
+
+# Google Trends connector (connectors/google_trends.py)
+pytrends>=4.9.2
+urllib3>=2.0
+
+# Optional: auto-load .env for wordstat API mode
+python-dotenv>=1.0

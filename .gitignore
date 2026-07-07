@@ -1,0 +1,47 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+*_secret*
+*_token*
+
+# Collected / cached data (never commit real market data)
+connectors/wb_data/
+connectors/ozon_data/
+connectors/gtrends_data/
+connectors/wordstat_data/
+*.sqlite
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Media / binary blobs
+*.mp3
+*.wav
+*.mp4
+*.zip
+*.tar
+*.tar.gz
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,33 @@
+[project]
+name = "marketplace-data-connectors"
+version = "0.1.0"
+description = "Resilient connectors to public marketplace APIs (WB / Wordstat / Google Trends / Ozon) with a single JSON contract, TTL cache, backoff and YAML fallback."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zaki-kek" }]
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+trends = [
+    "pytrends>=4.9.2",
+    "urllib3>=2.0",
+]
+dotenv = [
+    "python-dotenv>=1.0",
+]
+test = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["connectors"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

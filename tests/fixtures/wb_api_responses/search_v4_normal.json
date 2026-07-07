@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "name": "search_v4_normal",
+    "description": "Корректный ответ WB search API v4 - 5 продуктов с реалистичными значениями"
+  },
+  "data": {
+    "products": [
+      {
+        "id": 100000001,
+        "name": "Кофе зерновой Premium 1кг арабика",
+        "brand": "BrewMaster",
+        "supplier": "ООО Кофейня Премиум",
+        "supplierId": 555001,
+        "feedbacks": 1532,
+        "reviewRating": 4.8,
+        "rating": 5,
+        "totalQuantity": 240,
+        "sizes": [
+          {
+            "name": "1 кг",
+            "origName": "1KG",
+            "rank": 0,
+            "optionId": 100000001001,
+            "stocks": [{"wh": 117986, "qty": 240, "time1": 1, "time2": 2}],
+            "price": {
+              "basic": 89000,
+              "product": 59000,
+              "total": 59000,
+              "logistics": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": 100000002,
+        "name": "Свеча соевая ароматическая ваниль",
+        "brand": "EcoCandle",
+        "supplier": "ИП Иванова Ароматы",
+        "supplierId": 555002,
+        "feedbacks": 812,
+        "reviewRating": 4.9,
+        "rating": 5,
+        "totalQuantity": 130,
+        "sizes": [
+          {
+            "name": "0",
+            "origName": "default",
+            "rank": 0,
+            "optionId": 100000002001,
+            "stocks": [{"wh": 117986, "qty": 130, "time1": 1, "time2": 2}],
+            "price": {
+              "basic": 49000,
+              "product": 35000,
+              "total": 35000,
+              "logistics": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": 100000003,
+        "name": "Магнит на холодильник Москва сувенир",
+        "brand": "SouvenirRu",
+        "supplier": "ООО Сувениры РФ",
+        "supplierId": 555003,
+        "feedbacks": 215,
+        "reviewRating": 4.7,
+        "rating": 5,
+        "totalQuantity": 480,
+        "sizes": [
+          {
+            "name": "0",
+            "origName": "default",
+            "rank": 0,
+            "optionId": 100000003001,
+            "stocks": [{"wh": 117986, "qty": 480, "time1": 1, "time2": 2}],
+            "price": {
+              "basic": 19000,
+              "product": 15000,
+              "total": 15000,
+              "logistics": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": 100000004,
+        "name": "Открытки винтажные СССР коллекция набор 30",
+        "brand": "RetroPrint",
+        "supplier": "ИП Старовойтов Винтаж",
+        "supplierId": 555004,
+        "feedbacks": 47,
+        "reviewRating": 4.5,
+        "rating": 4,
+        "totalQuantity": 60,
+        "sizes": [
+          {
+            "name": "0",
+            "origName": "default",
+            "rank": 0,
+            "optionId": 100000004001,
+            "stocks": [{"wh": 117986, "qty": 60, "time1": 2, "time2": 4}],
+            "price": {
+              "basic": 28000,
+              "product": 20000,
+              "total": 20000,
+              "logistics": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": 100000005,
+        "name": "Гаджет беспроводной зарядка USB-C 65W",
+        "brand": "TechPro",
+        "supplier": "ООО ТекноДистрибьюшн",
+        "supplierId": 555005,
+        "feedbacks": 612,
+        "reviewRating": 4.6,
+        "rating": 5,
+        "totalQuantity": 95,
+        "sizes": [
+          {
+            "name": "0",
+            "origName": "default",
+            "rank": 0,
+            "optionId": 100000005001,
+            "stocks": [{"wh": 117986, "qty": 95, "time1": 1, "time2": 2}],
+            "price": {
+              "basic": 159000,
+              "product": 120000,
+              "total": 120000,
+              "logistics": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

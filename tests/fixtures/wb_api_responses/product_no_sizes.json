@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "product_no_sizes",
+    "description": "Продукт с пустым массивом sizes - для теста CRIT #8 (отсутствие .price)"
+  },
+  "data": {
+    "products": [
+      {
+        "id": 200000001,
+        "name": "Битый продукт без sizes",
+        "brand": "BugBrand",
+        "supplier": "ООО Тестовый Поставщик",
+        "supplierId": 666001,
+        "feedbacks": 0,
+        "reviewRating": 0,
+        "rating": 0,
+        "totalQuantity": 0,
+        "sizes": []
+      }
+    ]
+  }
+}
