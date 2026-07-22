@@ -1,5 +1,7 @@
 # marketplace-data-connectors
 
+[![CI](https://github.com/Zaki-kek/marketplace-data-connectors/actions/workflows/ci.yml/badge.svg)](https://github.com/Zaki-kek/marketplace-data-connectors/actions/workflows/ci.yml)
+
 Resilient data connectors to PUBLIC marketplace and search-demand APIs, built for analyst pipelines. Four connectors - Wildberries, Yandex Wordstat, Google Trends, Ozon - each exposing the same JSON contract on stdout so they can be chained from a shell or wrapped by an agent.
 
 No seller logins, no scraping of protected pages. Everything runs against public JSON endpoints or a manual YAML fallback that a human fills in from the browser.
